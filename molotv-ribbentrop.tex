@@ -3,7 +3,7 @@
 \usepackage{fontspec}
 \usepackage{polyglossia} % Handles Malayalam hyphenation and script mapping
 
-%%%%%%%% Footer customisation %%%%
+%%%%%%%% Footer customization %%%%
 % Package for customizing headers and footers
 \usepackage{fancyhdr} 
 \pagestyle{fancy}
@@ -22,16 +22,18 @@
 \renewcommand{\headrulewidth}{0pt}
 %%%%%%%%
 
-% മലയാളം ഫോണ്ട് ക്രമീകരണം (നിങ്ങളുടെ സിസ്റ്റത്തിലുള്ള ഫോണ്ടിന്റെ പേര് നൽകുക)
+% Malayalam Font adjustment. My font is RIT Rachana.
 \newfontfamily\malayalamfont[Script=Malayalam]{RIT Rachana} 
 \usepackage{polyglossia}
 \setmainlanguage{malayalam}
 
 \title{\textbf{മൊളോടോവ് - റിബെന്‍ട്രോപ്പ് കരാർ}\thanks{കടപ്പാട്: Primary Resources in International Affairs (PRIA), International Relations and Security Network (ISN), ETH Zurich. ശേഖരിച്ചത്: http://www.fordham.edu/halsall/mod/1939pact.html}}
-\author{മലയാള പരിഭാഷ : തോമസ് എം. വാഴപ്പിള്ളി}
+\author{മലയാള പരിഭാഷ : തോമസ് എം. വാഴപ്പിള്ളി\textsuperscript{1}}
+
 \date{23 ഓഗസ്റ്റ് 1939}
 
 \begin{document}
+\footnotetext[1]{2019-ല്‍ പരിഭാഷപ്പെടുത്തിയ ഈ പ്രമാണം 2026 ജൂണ്‍ 6൹ തെറ്റുകള്‍ തിരുത്തുകയും \LaTeX\ -ല്‍ പുനര്‍വിന്യസിക്കുകയും ചെയ്തതാണു്.}
 
 \maketitle
 
@@ -85,5 +87,5 @@
 \noindent
 ജർമ്മൻ റെയ്ക്ക് ഗവൺമെന്റിനു വേണ്ടി: \textbf{വി. റിബെന്‍ട്രോപ്പ്} \\
 യു.എസ്.എസ്.ആർ ഗവൺമെന്റിനു വേണ്ടി: \textbf{വി. മൊളോടോവ്}
-
+% This translation was done on May 2019 and recently redrafted in LaTeX and uploaded to github.
 \end{document}
